@@ -217,7 +217,7 @@ export function PanelInhalt({
       <p className="mt-1 text-sm text-ink-soft">{satz}</p>
       <p className="mt-3 rounded-md bg-cream-dark px-3 py-2 text-sm text-ink-soft">
         Privates Projekt, kein Auftritt der Stadt. Verbindlich sind die jeweiligen Quellen.
-        Kein Tracking.
+        Aufrufe werden ohne Cookies gezählt.
       </p>
       <ul className="mt-3">
         <li>

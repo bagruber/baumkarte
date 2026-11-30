@@ -15,7 +15,7 @@ Repo. Was bleibt, gilt nur hier:
 - Keine Erwähnung von KI-Tools/Assistenten — nirgendwo: nicht im Code, nicht
   in Commits, nicht im README, nicht in der App.
 - Sprache: UI-Texte und Doku deutsch, Code-Bezeichner englisch.
-- Kein Tracking, keine Cookies, kein `localStorage`/`sessionStorage`.
+- Keine Cookies, kein `localStorage`/`sessionStorage`. Gezählt wird nur über die Zählung von moosburg.eu (`PLATTFORM.md`).
 
 ---
 

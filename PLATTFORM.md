@@ -44,13 +44,13 @@ deployt dann. Bewusst so und nicht als zweiter FTP-Schritt in `umwelt.yml`:
 der Deploy bleibt an einer Stelle. Der Trigger feuert auch an Tagen ohne neue
 Messwerte, dann überträgt die Action inkrementell nichts.
 
-## Offen: Zählung einbinden
+## Zählung
 
-Die Zeile `<script src="/assets/zaehler.js" defer></script>` fehlt noch vor
-`</body>` in `index.html`, mit absolutem Pfad. Die App hat nur eine Ansicht, der
-Aufruf beim Laden genügt, ein Routenwechsel ist nicht zu melden. Auf GitHub
-Pages läuft der Aufruf absichtlich ins Leere, damit die Pages-Zwillinge die
-Zahlen nicht verdoppeln.
+`index.html` bindet vor `</body>` die Zählung von moosburg.eu ein,
+`<script src="/assets/zaehler.js" defer></script>`, mit absolutem Pfad. Die App
+hat nur eine Ansicht, der Aufruf beim Laden genügt, ein Routenwechsel ist nicht
+zu melden. Auf GitHub Pages läuft der Aufruf absichtlich ins Leere, damit die
+Pages-Zwillinge die Zahlen nicht verdoppeln.
 
 Warum die Zählung ohne Einwilligungsbanner auskommt, und warum deshalb hier
 niemals eine Sitzungs-ID in `sessionStorage` oder `localStorage` nachgerüstet

@@ -3,14 +3,14 @@
 **2.868.813 Einzelbäume** zwischen Moosburg an der Isar und Landshut auf einer
 interaktiven Karte — jeder Punkt ein Baum, gefärbt nach seiner Höhe. Antippen
 zeigt Baumhöhe und Geländehöhe, ein Regler filtert nach Mindesthöhe (z. B. nur
-Baumriesen ab 30 m). Mobile-first, rein statisch, ohne Tracking.
+Baumriesen ab 30 m). Mobile-first, rein statisch, ohne Cookies.
 
 🔗 **Live:** [bagruber.github.io/baumkarte](https://bagruber.github.io/baumkarte/)
 
 > ⚠️ **Hinweis:** Dieses Projekt ist eine **private Eigenentwicklung**, kein
 > offizielles Angebot einer Behörde. Wünsche und Bug-Reports gerne als
 > [GitHub-Issue](https://github.com/bagruber/baumkarte/issues).
-> Keine Datenerfassung, kein Tracking, keine Cookies.
+> Keine Cookies. Auf moosburg.eu werden die Aufrufe gezählt, was dabei festgehalten wird, steht unter [moosburg.eu/datenschutz](https://moosburg.eu/datenschutz/).
 
 ## Daten
 
