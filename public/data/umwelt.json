@@ -1,16 +1,16 @@
 {
-  "stand": "2026-11-29",
-  "abgerufen": "2026-11-30",
+  "stand": "2026-11-30",
+  "abgerufen": "2026-12-02",
   "station": {
     "id": 7075,
     "name": "Elsendorf-Horneck",
     "entfernung_km": 24
   },
   "bodenfeuchte": {
-    "aktuell": 71,
-    "referenz": 110,
+    "aktuell": 72,
+    "referenz": 111,
     "referenz_zeitraum": "2005–2025",
-    "trockenere_vergleichstage": 11,
+    "trockenere_vergleichstage": 10,
     "vergleichstage": 315,
     "einheit": "% nFK"
   },
