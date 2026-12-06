@@ -1,6 +1,6 @@
 {
-  "stand": "2026-12-04",
-  "abgerufen": "2026-12-05",
+  "stand": "2026-12-05",
+  "abgerufen": "2026-12-06",
   "station": {
     "id": 7075,
     "name": "Elsendorf-Horneck",
@@ -10,7 +10,7 @@
     "aktuell": 72,
     "referenz": 112,
     "referenz_zeitraum": "2005–2025",
-    "trockenere_vergleichstage": 6,
+    "trockenere_vergleichstage": 5,
     "vergleichstage": 315,
     "einheit": "% nFK"
   },
