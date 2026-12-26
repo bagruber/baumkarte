@@ -42,6 +42,10 @@ jobs:
       - run: pnpm test
       - run: pnpm run build:hostinger
 
+      # Die Karte einmal im Chrome des Runners, bevor etwas hochgeladen wird
+      # (scripts/rauchtest.mjs).
+      - run: pnpm run rauchtest
+
       # public/.htaccess wandert mit und ist hier entscheidend: Die Kacheln
       # werden per HTTP-Range gelesen. Würde Apache die .pmtiles-Datei
       # komprimieren, verschöben sich die Byte-Offsets und die Karte bliebe
