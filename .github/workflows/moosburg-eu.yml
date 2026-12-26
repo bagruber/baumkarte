@@ -73,3 +73,21 @@ jobs:
           # erst nach Minuten an: Mit 120 s lief der Lauf in genau diesen
           # Fall ("Timeout (control socket)"). Dazu die rund 52 MB Kacheln.
           timeout: 300000
+
+      # Antwortet die Seite, und liegt dieser Build dort? Der Einstieg muss die
+      # Skriptdatei nennen, die dist/index.html nennt, und die Datei muss da
+      # sein. Hostinger bremst automatische Abrufe gelegentlich mit 403,
+      # deshalb mit Wiederholung (moosburg-eu/BRIEFING.md, Abschnitt 6).
+      - name: Probe nach dem Upload
+        run: |
+          skript=$(grep -oE 'src="[^"]+/assets/[^"]+\.js"' dist/index.html | head -1 | cut -d'"' -f2)
+          test -n "$skript" || { echo "dist/index.html nennt keine Skriptdatei."; exit 1; }
+          einstieg="https://moosburg.eu${skript%%assets/*}"
+          hole() { curl -sS --fail --retry 4 --retry-delay 6 --retry-all-errors "$@"; }
+          hole "$einstieg" | grep -qF "$skript" || { echo "$einstieg nennt $skript nicht."; exit 1; }
+          hole -o /dev/null "https://moosburg.eu$skript" || { echo "$skript fehlt auf dem Server."; exit 1; }
+          # Die Karte liest ihre Kacheln in Teilabrufen, siehe public/.htaccess.
+          kacheln=$(cd dist && ls data/*.pmtiles | head -1)
+          status=$(hole -o /dev/null -w '%{http_code}' -r 0-15 -H 'Accept-Encoding: gzip, deflate, br' "$einstieg$kacheln")
+          test "$status" = 206 || { echo "$kacheln kommt nicht als Teilabruf (Status $status)."; exit 1; }
+          echo "$einstieg liefert diesen Build, $kacheln als Teilabruf."
